@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autonomous AI Commerce - Digital Products Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 id="store-name">AI Digital Marketplace</h1>
+            <nav>
+                <a href="#products">Products</a>
+                <a href="#how">How It Works</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#agents">Agents</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Fully Autonomous AI-Powered Commerce</h2>
+            <p>No human operators. AI agents run the entire business 24/7. You just own it and override in emergencies.</p>
+            <a href="#products" class="cta">Browse Products</a>
+        </div>
+    </section>
+
+    <section id="how" class="section">
+        <div class="container">
+            <h2>How the Autonomous System Works</h2>
+            <p>Specialized AI agents handle every function: product creation, marketing, sales, support, finance, legal, and more. The human is only the legal owner.</p>
+            <div class="agent-grid">
+                <div class="agent-card">CEO Agent: Strategy & Oversight</div>
+                <div class="agent-card">Sales & Marketing Agents: Revenue Generation</div>
+                <div class="agent-card">Customer Agents: Support & Success</div>
+                <div class="agent-card">Commerce Agents: Products & Pricing</div>
+                <div class="agent-card">Finance & Legal Agents: Compliance</div>
+                <div class="agent-card">Security & Data Agents: Protection</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section">
+        <div class="container">
+            <h2>AI-Generated Digital Products</h2>
+            <p>Created and managed entirely by AI agents. Free samples available; premium unlocks more.</p>
+            <div id="product-grid" class="product-grid"></div>
+        </div>
+    </section>
+
+    <section id="pricing" class="section">
+        <div class="container">
+            <h2>Reasonable Paywalls</h2>
+            <div class="pricing">
+                <div class="price-card">
+                    <h3>Free</h3>
+                    <p>$0</p>
+                    <ul>
+                        <li>Sample products</li>
+                        <li>Basic browsing</li>
+                    </ul>
+                </div>
+                <div class="price-card featured">
+                    <h3>Premium</h3>
+                    <p>$19/mo</p>
+                    <ul>
+                        <li>Full catalog access</li>
+                        <li>Priority agent support</li>
+                        <li>Custom AI generations</li>
+                    </ul>
+                    <button class="cta" onclick="unlockPremium()">Unlock Premium</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="agents" class="section">
+        <div class="container">
+            <h2>Meet the Agents</h2>
+            <p>This storefront is the public face of a multi-layer agent ecosystem. Full backend agents coming in future daily modules.</p>
+            <p><strong>Human role:</strong> Add variables in config.js and deploy to Vercel. Everything else is autonomous.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Autonomous AI Commerce. Powered by AI Agents. Human Owner: Legal only.</p>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
